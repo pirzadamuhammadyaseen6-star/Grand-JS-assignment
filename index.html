@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+// Q: 1
+        for (let a = 1; a <= 10; a++){
+            document.write(a)
+        };
+
+
+
+
+        document.write("<br>" + "<br>")
+
+
+// Q: 2
+        // FOR LOOP jab number ki iteration pata ho 
+        for (let y = 1; y <= 12; y++){
+            document.write("FOR LOOP:" + y + "<br>")
+        };
+
+document.write("<br>")
+
+        //  WHILE LOOP jab conditon pe depend ho
+        let j = 1;
+        while(j <= 8){
+            document.write("WHILE LOOP" + j + "<br>")
+            j++;
+        };
+
+
+
+
+
+//  Q 3
+let i = 1;
+do{
+    document.write("DO WHILE LOOP <br>");
+    i++;
+}
+while(i <= 10);
+
+
+
+
+
+
+    //    Q 4
+        let name = ["Muhammad", "Yaseen", "Pirzada"]
+         name.forEach(function(my){
+            document.write(my + "<br>");
+         });
+
+
+
+// Q 5
+let student = {
+  name: "Muhammad Yaseen",
+  age: 18,
+  grade: "A"
+};
+
+for(let key in student){
+  document.write(key + " : " + student[key] + "<br>");
+};
+
+
+
+// Q 6
+function sum(a,b){
+return a + b;
+}
+console.log(sum(10,10));
+
+
+
+// Q 7
+let  arrow = (text) => text.toUpperCase();
+document.write("yaseen");
+
+
+
+// Q 8
+setTimeout(function(){
+    document.write("Im Muhammad Yaseen");
+}, 2000);
+
+
+
+// Q9
+function square(num){
+    return num + num;
+}
+document.write(square(10));
+
+
+
+// Q10
+function number(){
+    for (let a = 1; a <= 10; a++){
+        document.write( a + "<br>");
+    }
+}
+number();
+
+
+// Q11
+function grade(marks){
+    if(marks >= 90){
+        document.write("Grade A");
+    } 
+    else if(marks >= 70){
+        document.write("Grade B");
+    }
+    else if(marks >= 40){
+        document.write("Grade C");
+    }
+    else{
+        document.write("Fail ");
+    }
+}
+
+
+
+// Q12
+document.write("1 Code reuse hota hai <br> ");
+document.write("2 Code readable aur manageable hota hai <br> ");
+document.write("3 Errors easily fix ho jate hain <br> ");
+
+
+
+
+
+// Q13
+let age = 18;
+
+if(age > 0){
+  if(age >= 18){
+    document.write("Adult");
+  } 
+  else {
+    document.write("Minor");
+  }
+}
+
+
+
+
+
+// Q14
+let day = 3;
+
+switch(day){
+  case 1:
+    document.write("Monday");
+    break;
+  case 2:
+    document.write("Wednesday");
+    break;
+  case 3:
+    document.write("Friday");
+    break;
+  default:
+    document.write("Harama class in 3 days hota he bas");
+}
+
+
+
+
+// Q15
+
+document.write("1 if else conditions ke liye use hoti he <br>");
+document.write("2 switch fixed values ke liye use hota he <br>");
+
+
+
+
+// Q16
+let numbers = [1,2,3,4,5,6];
+
+for(let z = 0; z < numbers.length; z++){
+  if(numbers[z] % 2 == 0){
+    document.write(numbers[z] + "<br>");
+  }
+}
+
+
+
+
+// Q17
+document.write("Default case tab run hota he jab koi case match nahi karta he")
+
+
+
+// Q18
+function calculator(a, b){
+  document.write("Addition " + (a + b) + "<br>");
+  document.write("Subtraction " +(a - b) + "<br>");
+  document.write("Multiplication " +(a * b) + "<br>");
+}
+
+calculator(10, 30);
+
+
+// Q19
+document.write("Break loop ko pura stop karta he <br>");
+document.write("Continue ek iteration skip karta he <br>");
+
+
+
+
+// Q20
+let A = 20;
+let hello = true;
+
+if(Age >= 18 && hello){
+  document.write("Entry Allowed ");
+} 
+else {
+  document.write("Entry Not Allowed ");
+}
+
+
+
+
+
+
+    </script>
+</body>
+</html>
